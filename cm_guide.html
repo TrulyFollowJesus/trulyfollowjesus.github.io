@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cape Mission · CM 남아공 단기선교 가이드북</title>
+<meta name="description" content="Cape Mission Project at UCT — From Campus to City, for Christ">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%94%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6ead8; --ink:#13293d; --soft:#4d6173; --card:#fffaf1;
+  --night:#0d2b45; --ocean:#1f6f8b; --sun:#f4a259; --protea:#e0708f; --fynbos:#2e7d5b;
+  --serif:"Noto Serif KR","Nanum Myeongjo","Apple SD Gothic Neo",serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{--paper:#0a1a2a;--ink:#f1e8d8;--soft:#9fb4c4;--card:#12283c}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.7;-webkit-text-size-adjust:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--protea);outline-offset:3px}
+
+/* ---------- Scene ---------- */
+.hero{position:relative;min-height:100svh;overflow:hidden;color:#fff;
+  background:linear-gradient(180deg,#0d2b45 0%,#27557a 38%,#e98f6f 74%,#f7c58b 100%);
+  display:flex;flex-direction:column}
+.stars{position:absolute;inset:0 0 50% 0;background:
+  radial-gradient(1.5px 1.5px at 12% 18%,#fff,transparent),radial-gradient(1.5px 1.5px at 30% 8%,#fff,transparent),
+  radial-gradient(1px 1px at 52% 22%,#fff,transparent),radial-gradient(1.5px 1.5px at 74% 10%,#fff,transparent),
+  radial-gradient(1px 1px at 90% 26%,#fff,transparent),radial-gradient(1px 1px at 20% 34%,#fff,transparent);opacity:.7}
+.head{position:relative;z-index:2;padding:calc(env(safe-area-inset-top,0px) + 48px) 24px 0;max-width:900px;width:100%;margin:0 auto}
+.head .proj{margin:0 0 12px;font-size:.95rem;font-weight:500;opacity:.85}
+.head h1{margin:0;font-family:var(--serif);font-weight:900;font-size:clamp(3rem,13vw,7rem);line-height:1;letter-spacing:-.02em}
+.head h2{margin:18px 0 0;font-size:clamp(1.15rem,4vw,1.6rem);font-weight:700;word-break:keep-all}
+.head .slogan{margin:10px 0 0;font-size:clamp(1rem,3vw,1.2rem);opacity:.95}
+.head .slogan b{color:#ffd58a;font-size:1.25em;font-family:var(--serif)}
+.go{position:relative;z-index:3;align-self:flex-start;margin:28px 0 0 max(24px,calc((100vw - 900px)/2 + 24px));
+  display:inline-flex;gap:10px;align-items:center;padding:14px 24px;border-radius:999px;background:#fff;color:var(--night);font-weight:700}
+.go:hover{background:#ffd58a}
+.scene{position:absolute;left:0;right:0;bottom:0;width:100%;height:64%;z-index:1}
+.sun{animation:rise 2.6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{transform:translateY(160px);opacity:.2}to{transform:none;opacity:1}}
+.cloud{animation:drift 26s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translateX(-70px)}to{transform:translateX(90px)}}
+.wave{animation:slide 14s linear infinite}
+.wave.b{animation-duration:9s;animation-direction:reverse}
+@keyframes slide{to{transform:translateX(-600px)}}
+
+/* ---------- Content ---------- */
+main{position:relative;z-index:2;max-width:900px;margin:0 auto;padding:56px 20px 24px}
+.lead{margin:0 0 36px;font-family:var(--serif);font-weight:700;font-size:clamp(1.35rem,4.4vw,2rem);line-height:1.55;word-break:keep-all}
+.lead small{display:block;margin-top:14px;font-family:var(--sans);font-weight:400;font-size:1rem;color:var(--soft);line-height:1.8}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.tile{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:168px;padding:20px;border-radius:26px;color:#fff;
+  overflow:hidden;transition:transform .2s,box-shadow .2s;box-shadow:0 10px 24px -14px rgba(13,43,69,.6)}
+.tile:hover{transform:translateY(-4px) rotate(-.4deg)}
+.tile:active{transform:scale(.97)}
+.tile .ico{font-size:2.6rem;line-height:1}
+.tile .arr{position:absolute;top:18px;right:18px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.22);display:grid;place-items:center}
+.tile .arr svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.tile b{display:block;font-size:1.12rem;line-height:1.3;word-break:keep-all}
+.tile span{display:block;margin-top:4px;font-size:.8rem;opacity:.8}
+.t1{grid-column:1/-1;min-height:230px;border-radius:34px;background:linear-gradient(135deg,#1f6f8b,#0d2b45)}
+.t1 .ico{font-size:3.6rem}.t1 b{font-family:var(--serif);font-size:1.7rem}
+.t2{background:linear-gradient(135deg,#e0708f,#b6406a)}
+.t3{background:linear-gradient(135deg,#2e7d5b,#1d5a40)}
+.t4{background:linear-gradient(135deg,#f4a259,#d0702b)}
+.t5{background:linear-gradient(135deg,#5b6fd0,#34428f)}
+@media(min-width:760px){
+  .grid{grid-template-columns:repeat(4,1fr);gap:16px}
+  .t1{grid-column:span 2;grid-row:span 2;min-height:380px;padding:28px}
+  .t1 b{font-size:2.1rem}
+}
+
+.verse{margin:56px 0 0;padding:36px 28px;border-radius:30px;background:var(--night);color:#f6ead8;position:relative;overflow:hidden}
+.verse::before{content:"“";position:absolute;top:-30px;left:14px;font-family:var(--serif);font-size:9rem;color:var(--sun);opacity:.35;line-height:1}
+.verse p{position:relative;margin:0;font-family:var(--serif);font-weight:700;font-size:clamp(1.2rem,4vw,1.6rem);line-height:1.7;word-break:keep-all}
+.verse cite{position:relative;display:block;margin-top:14px;font-style:normal;color:#ffd58a;font-size:.95rem}
+
+footer{padding:64px 20px calc(env(safe-area-inset-bottom,0px) + 72px);text-align:center}
+footer p{margin:0 0 10px;color:var(--soft);font-size:.9rem}
+footer strong{display:block;font-family:var(--serif);font-weight:900;font-size:clamp(1.6rem,6.5vw,3rem);line-height:1.25}
+footer strong i{font-style:normal;color:var(--protea)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sun,.cloud,.wave{animation:none}.tile{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="head">
+    <p class="proj">Cape Mission Project at UCT</p>
+    <h1>Cape<br>Mission</h1>
+    <h2>CM 남아공 단기선교 가이드북</h2>
+    <p class="slogan">From <b>C</b>ampus to <b>C</b>ity, for <b>C</b>hrist</p>
+  </div>
+  <a class="go" href="#start">들어가기 ↓</a>
+
+  <svg class="scene" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs><radialGradient id="g"><stop offset="0" stop-color="#ffe3a8"/><stop offset="1" stop-color="#ffd58a" stop-opacity="0"/></radialGradient></defs>
+    <g class="sun"><circle cx="880" cy="300" r="190" fill="url(#g)"/><circle cx="880" cy="300" r="62" fill="#ffe3a8"/></g>
+    <path d="M0 640V400C80 380 150 330 230 340L300 300L380 350C450 380 520 360 560 390L1200 420V640Z" fill="#6b5a8a" opacity=".85"/>
+    <path d="M0 640V470C110 450 220 390 330 320L395 262H845L915 322C1020 395 1100 450 1200 468V640Z" fill="#1c3550"/>
+    <g class="cloud" fill="#fff" opacity=".92">
+      <ellipse cx="560" cy="262" rx="150" ry="22"/><ellipse cx="660" cy="248" rx="120" ry="24"/><ellipse cx="760" cy="266" rx="110" ry="18"/>
+    </g>
+    <g class="wave b" fill="#1f6f8b" opacity=".9"><path d="M-600 560q75-26 150 0t150 0 150 0 150 0 150 0 150 0 150 0 150 0 150 0 150 0 150 0 150 0 150 0V640H-600Z"/></g>
+    <g class="wave" fill="#0d2b45"><path d="M-600 595q75 24 150 0t150 0 150 0 150 0 150 0 150 0 150 0 150 0 150 0 150 0 150 0 150 0 150 0V640H-600Z"/></g>
+  </svg>
+</header>
+
+<main id="start">
+  <p class="lead">남아공을 사랑하는 선교사님들,<br>진심으로 환영합니다
+    <small>아름다운 Cape Town에서 UCT CCC 학생들과 함께 하나되고 서로 사랑하며, UCT에서 천하보다 귀한 한 영혼을 만나 품고 사랑하며, “하나님께서 하셨다‼️”라고 고백하는 선교가 되기를 바랍니다⭐️</small>
+  </p>
+
+  <nav class="grid" aria-label="바로가기">
+    <a class="tile t1" href="https://app.notion.com/p/b15035eb82bf830da27b016b84de6a5a?pvs=21" target="_blank" rel="noopener">
+      <i class="arr"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></i>
+      <span class="ico">📖</span><div><b>단기선교 가이드북⭐️</b><span>Notion</span></div></a>
+    <a class="tile t2" href="https://trulyfollowjesus.github.io/" target="_blank" rel="noopener">
+      <i class="arr"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></i>
+      <span class="ico">📱</span><div><b>CM Project 2027 어플</b><span>trulyfollowjesus.github.io</span></div></a>
+    <a class="tile t3" href="https://tfjworld.github.io/" target="_blank" rel="noopener">
+      <i class="arr"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></i>
+      <span class="ico">🎮</span><div><b>TFJ World 게임</b><span>tfjworld.github.io</span></div></a>
+    <a class="tile t4" href="https://sites.google.com/kccc.org/tfj-community" target="_blank" rel="noopener">
+      <i class="arr"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></i>
+      <span class="ico">📚</span><div><b>TFJ.Comm 교재 사이트</b><span>sites.google.com</span></div></a>
+    <a class="tile t5" href="https://litt.ly/uct_ccc" target="_blank" rel="noopener">
+      <i class="arr"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></i>
+      <span class="ico">⛰️</span><div><b>UCT CCC 페이지</b><span>litt.ly/uct_ccc</span></div></a>
+  </nav>
+
+  <blockquote class="verse" style="margin-left:0;margin-right:0">
+    <p>나는 심었고 아볼로는 물을 주었으되 오직 하나님께서 자라나게 하셨나니</p>
+    <cite>고린도전서 3장 6절</cite>
+  </blockquote>
+</main>
+
+<footer>
+  <p>Our Slogan</p>
+  <strong>Build Together,<br><i>Rejoice</i> Together</strong>
+</footer>
+
+</body>
+</html>
